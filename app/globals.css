@@ -1,26 +1,141 @@
 @import "tailwindcss";
 
+/* Dark palette: :root for no-JS / first paint; html.dark when next-themes applies class */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --ink: #000000;
+  --volt: #e0ff25;
+  --ghost: #f9f9f9;
+  --card: #111111;
+  --grid-line: rgba(249, 249, 249, 0.045);
+  --grain-opacity: 0.055;
+  --grain-blend: overlay;
+  --cursor-surface: rgba(0, 0, 0, 0.85);
+  --cursor-border: rgba(224, 255, 37, 0.45);
+  --cursor-glow: rgba(224, 255, 37, 0.25);
+}
+
+html.dark {
+  color-scheme: dark;
+  --ink: #000000;
+  --volt: #e0ff25;
+  --ghost: #f9f9f9;
+  --card: #111111;
+  --grid-line: rgba(249, 249, 249, 0.045);
+  --grain-opacity: 0.055;
+  --grain-blend: overlay;
+  --cursor-surface: rgba(0, 0, 0, 0.85);
+  --cursor-border: rgba(224, 255, 37, 0.45);
+  --cursor-glow: rgba(224, 255, 37, 0.25);
+}
+
+html.light {
+  color-scheme: light;
+  --ink: #f2f2ef;
+  --volt: #b8cf00;
+  --ghost: #141414;
+  --card: #ffffff;
+  --grid-line: rgba(0, 0, 0, 0.06);
+  --grain-opacity: 0.035;
+  --grain-blend: multiply;
+  --cursor-surface: rgba(255, 255, 255, 0.92);
+  --cursor-border: rgba(20, 20, 20, 0.18);
+  --cursor-glow: rgba(184, 207, 0, 0.35);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: var(--ink);
+  --color-volt: var(--volt);
+  --color-ghost: var(--ghost);
+  --color-card: var(--card);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-display), ui-serif, Georgia, serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+  min-height: 100%;
+  background-color: var(--ink);
+  color: var(--ghost);
+  font-family: var(--font-sans);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  opacity: 1;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 0.5px, transparent 0.5px),
+    linear-gradient(to bottom, var(--grid-line) 0.5px, transparent 0.5px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 0%, black 0%, transparent 68%);
+}
+
+body::after {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  opacity: var(--grain-opacity);
+  mix-blend-mode: var(--grain-blend);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+.prose-article {
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: color-mix(in srgb, var(--ghost) 78%, transparent);
+}
+
+@media (min-width: 768px) {
+  .prose-article {
+    font-size: 1rem;
+  }
+}
+
+@media (pointer: fine) and (min-width: 768px) {
+  html.use-custom-cursor,
+  html.use-custom-cursor * {
+    cursor: none !important;
+  }
+
+  html.use-custom-cursor input,
+  html.use-custom-cursor textarea,
+  html.use-custom-cursor [contenteditable="true"],
+  html.use-custom-cursor select {
+    cursor: text !important;
+  }
+}
+
+/* Native selects: readable in both themes */
+select.nav-select,
+select.work-industry-select {
+  background-color: color-mix(in srgb, var(--card) 92%, transparent);
+  color: var(--ghost);
+  border-color: color-mix(in srgb, var(--ghost) 14%, transparent);
+}
+
+html.light select.nav-select option,
+html.light select.work-industry-select option {
+  background-color: #ffffff;
+  color: #141414;
 }

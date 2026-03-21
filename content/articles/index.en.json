@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "signals-over-slides",
+    "title": "Signals over slides: shipping eval harnesses that survive contact with reality",
+    "date": "2025-11-02",
+    "excerpt": "Why offline benchmarks lie, and how we structure production-grade eval loops for agentic systems.",
+    "previewImage": "/media/journal-1.svg",
+    "readingMinutes": 6
+  },
+  {
+    "slug": "designing-for-refusal",
+    "title": "Designing for refusal: guardrails that feel like product, not policy",
+    "date": "2025-10-18",
+    "excerpt": "Patterns for transparent denials, graceful degradation, and operator trust in high-stakes copilots.",
+    "previewImage": "/media/journal-2.svg",
+    "readingMinutes": 5
+  },
+  {
+    "slug": "latency-budgets",
+    "title": "Latency budgets for multimodal stacks",
+    "date": "2025-09-30",
+    "excerpt": "A field guide to tracing, batching, and caching when vision, audio, and text share one user-facing surface.",
+    "previewImage": "/media/journal-3.svg",
+    "readingMinutes": 8
+  }
+]

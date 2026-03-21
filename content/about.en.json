@@ -1,0 +1,24 @@
+{
+  "eyebrow": "About",
+  "headline": "A small senior team. Enterprise-grade rigor.",
+  "lede": "NORTHLINE is an AI systems studio. We help banks, retailers, health systems, carriers, factories, and product teams ship copilots and computer vision that pass legal, security, and on-call—without watering down the story.",
+  "pillars": [
+    {
+      "title": "Surgical scope",
+      "body": "We win on crisp problem statements, tight surfaces, and measurable outcomes—not vague transformation."
+    },
+    {
+      "title": "Production discipline",
+      "body": "Tracing, redaction, human approvals, and rollback paths are product features, not afterthoughts."
+    },
+    {
+      "title": "Operator empathy",
+      "body": "The best model is the one your team will actually run under pressure. We design for that reality."
+    }
+  ],
+  "stats": [
+    { "label": "Median time-to-pilot", "value": "6 weeks" },
+    { "label": "Programs with live evals", "value": "100%" },
+    { "label": "Vertical playbooks live", "value": "20" }
+  ]
+}

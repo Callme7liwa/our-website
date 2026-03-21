@@ -1,0 +1,7 @@
+# Budgets de latence pour les stacks multimodales
+
+La multimodalité multiplie les files d’attente : encodage, files GPU, agrégation et rendu. Nous budgétisons la latence **par étape**, avec des SLO utilisateur visibles et des budgets internes plus stricts pour absorber les pics.
+
+Tracez chaque requête de bout en bout ; si vous ne pouvez pas attribuer 200 ms à un composant précis, vous n’optimisez pas—vous devinez. Le batching et le cache ne sont utiles que lorsque les dépendances de fraîcheur sont explicites.
+
+Les équipes qui publient des budgets partagés arrêtent les débats « assez rapide » et passent aux arbitrages mesurables—même quand la vision et l’audio partagent la même barre de progression.

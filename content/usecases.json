@@ -1,0 +1,564 @@
+{
+  "industries": [
+    {
+      "id": "finance",
+      "label": "Finance",
+      "metric": "+41% analyst throughput",
+      "summary": "Grounded copilots for risk, markets, and customer comms—with citations, approvals, and traces your auditors expect.",
+      "usecases": [
+        {
+          "title": "Fraud & AML triage copilot",
+          "detail": "Rank alerts with explainable evidence chains; investigators start with a narrative, not a blank screen."
+        },
+        {
+          "title": "Regulatory & exam narrative drafting",
+          "detail": "First drafts from policy libraries and tickets—reviewers edit structured output instead of rebuilding timelines."
+        },
+        {
+          "title": "Wealth & lending document intelligence",
+          "detail": "Extract covenants and exceptions from unstructured packs; surface deltas across versions in minutes."
+        },
+        {
+          "title": "Insurance claims acceleration",
+          "detail": "Triage FNOL with multimodal evidence and policy retrieval; adjusters begin with structured loss summaries."
+        },
+        {
+          "title": "Markets & risk desk briefings",
+          "detail": "Desk-ready summaries from filings and feeds with strict attribution before anything goes external."
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "label": "Retail",
+      "metric": "+31% attach on guided journeys",
+      "summary": "Connect catalog, stores, and service with AI that respects margin, inventory, and brand voice.",
+      "usecases": [
+        {
+          "title": "Conversational commerce & bundles",
+          "detail": "Grounded recommendations with visual search—only SKUs that can ship from the right node."
+        },
+        {
+          "title": "Markdown & waste reduction",
+          "detail": "Demand signals from POS, weather, and promos that protect margin while clearing the right depth."
+        },
+        {
+          "title": "Store associate silent expert",
+          "detail": "SOP-grounded answers that are short, sourced, and safe for new hires on week one."
+        },
+        {
+          "title": "Loyalty rescue & next-best-action",
+          "detail": "Explainable cohorts with pre-approved offers your CRM and legal teams actually allow."
+        },
+        {
+          "title": "Omnichannel fraud & returns intelligence",
+          "detail": "Spot abuse patterns without punishing good customers—thresholds and overrides you control."
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare",
+      "metric": "−38% admin minutes per encounter",
+      "summary": "Documentation, access, and payer workflows with abstain paths and PHI-safe retrieval.",
+      "usecases": [
+        {
+          "title": "Ambient clinical documentation",
+          "detail": "Specialty-aware drafts and coding suggestions—nothing posts without explicit clinician sign-off."
+        },
+        {
+          "title": "Prior authorization completeness",
+          "detail": "Payer policy mapped to chart facts; missing artifacts flagged before submission."
+        },
+        {
+          "title": "Care-gap & quality outreach",
+          "detail": "Prioritized lists with plain-language reasons care teams can defend to patients."
+        },
+        {
+          "title": "OR & infusion scheduling assist",
+          "detail": "Scenario comparisons with explicit trade-offs on utilization, labor, and equipment."
+        },
+        {
+          "title": "Patient access & benefits clarity",
+          "detail": "Concise estimates with deep links to eligibility artifacts your call center can verify."
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "label": "Logistics",
+      "metric": "+22% OTIF",
+      "summary": "Yards, hubs, and last mile made legible—vision, comms mining, and optimization operators can explain.",
+      "usecases": [
+        {
+          "title": "Exception root-cause from messy comms",
+          "detail": "Cluster carrier noise into incidents with suggested owners before SLAs burn."
+        },
+        {
+          "title": "Load & dock planning under live constraints",
+          "detail": "Feasible options with trade-offs on labor, trailer types, and temperature lanes."
+        },
+        {
+          "title": "Last-mile promise & proactive comms",
+          "detail": "Realistic ETAs and customer messages drafted from live depot and traffic signals."
+        },
+        {
+          "title": "Cold-chain deviation response",
+          "detail": "Sensor timelines plus SOPs to recommend containment—with evidence regulators expect."
+        },
+        {
+          "title": "Freight audit & invoice defense",
+          "detail": "Line-level match to contracts; disputes ship with machine-assembled evidence bundles."
+        }
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "label": "Manufacturing",
+      "metric": "−27% unplanned downtime",
+      "summary": "Line-side vision, maintenance copilots, and quality narratives leadership can act on.",
+      "usecases": [
+        {
+          "title": "Visual defect detection with feedback",
+          "detail": "One-tap false-positive corrections so models improve without waiting for batch retrains."
+        },
+        {
+          "title": "Predictive maintenance copilots",
+          "detail": "Ranked work orders from vibration, thermal, and MES alarms with linked runbooks."
+        },
+        {
+          "title": "Production scheduling under disruption",
+          "detail": "Re-sequence scenarios with explicit OTIF, cost, and changeover trade-offs."
+        },
+        {
+          "title": "CAPA narrative automation",
+          "detail": "MES + lab + containment stitched into audit-ready drafts your QA team edits, not invents."
+        },
+        {
+          "title": "Yield & energy within safety envelopes",
+          "detail": "Setpoint suggestions with cited sensor bands and policies that protect people and product."
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "label": "Technology",
+      "metric": "−44% Tier-1 handle time",
+      "summary": "In-product answers, sales clarity, and engineering velocity without hallucinating your roadmap.",
+      "usecases": [
+        {
+          "title": "In-product answers grounded in docs",
+          "detail": "Short, cited responses from knowledge bases and release notes—trust survives wrong answers."
+        },
+        {
+          "title": "Sales cycle intelligence & CRM hygiene",
+          "detail": "Call summaries, objections, and next steps with fields reps will actually complete."
+        },
+        {
+          "title": "Engineering on-call triage",
+          "detail": "Logs, traces, and past incidents ranked with runbook links—MTTI drops sustainably."
+        },
+        {
+          "title": "Security & compliance review assist",
+          "detail": "Map changes to controls; reviewers focus on exceptions, not re-keying last quarter."
+        },
+        {
+          "title": "Billing & usage explanations",
+          "detail": "Plain-language invoices with deep links to meters and contracts—fewer disputes, faster expansion."
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "label": "Energy & utilities",
+      "metric": "−19% field revisit rate",
+      "summary": "Grid, generation, and field ops copilots with safety-first guardrails and equipment context.",
+      "usecases": [
+        {
+          "title": "Outage prediction & crew routing",
+          "detail": "Fuse weather, asset health, and historical outages into prioritized patrol and truck rolls."
+        },
+        {
+          "title": "Work order narrative from telemetry",
+          "detail": "Technicians arrive with structured hypotheses, parts hints, and linked one-line diagrams."
+        },
+        {
+          "title": "DER & flexibility forecasting",
+          "detail": "Explainable net load scenarios for traders and planners under changing interconnection rules."
+        },
+        {
+          "title": "Regulatory filing assist",
+          "detail": "Draft tables and narratives from operational datasets with lineage to source SCADA extracts."
+        },
+        {
+          "title": "Customer high-bill explanations",
+          "detail": "Usage spikes tied to weather, rate schedules, and meter events—fewer angry escalations."
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "label": "Insurance",
+      "metric": "−26% cycle time to settlement",
+      "summary": "Underwriting, claims, and service copilots with policy-grounded answers and human gates.",
+      "usecases": [
+        {
+          "title": "Submission triage & risk summarization",
+          "detail": "Brokers and underwriters start with structured exposures, not PDF archaeology."
+        },
+        {
+          "title": "Claims document package assembly",
+          "detail": "Missing fields and policy clauses surfaced before adjusters chase the insured again."
+        },
+        {
+          "title": "Fraud signal fusion with narratives",
+          "detail": "Link third-party data, images, and FNOL text into investigator-ready briefs."
+        },
+        {
+          "title": "Policyholder self-service grounded Q&A",
+          "detail": "Coverage answers with citations to endorsements—deflection without silent wrong answers."
+        },
+        {
+          "title": "Cat event surge staffing forecasts",
+          "detail": "Predict inbound by peril and region; route templates and scripts before phones light up."
+        }
+      ]
+    },
+    {
+      "id": "telecom",
+      "label": "Telecommunications",
+      "metric": "+17% first-call resolution",
+      "summary": "Network, billing, and care copilots that respect OSS/BSS truth and escalation paths.",
+      "usecases": [
+        {
+          "title": "Network fault correlation narratives",
+          "detail": "Alarms, topology, and tickets fused into ranked root-cause hypotheses for NOC engineers."
+        },
+        {
+          "title": "Plan & device recommendation guardrailed",
+          "detail": "Offers constrained by inventory, eligibility, and promo rules—no rogue upsell scripts."
+        },
+        {
+          "title": "Small-cell & fiber permit packet assist",
+          "detail": "Assemble jurisdictional checklists from similar filings; legal reviews diffs, not blank forms."
+        },
+        {
+          "title": "Roaming & billing dispute resolution",
+          "detail": "CDRs and partner agreements retrieved to explain charges with one coherent story."
+        },
+        {
+          "title": "Field install quality vision checks",
+          "detail": "Photo verification of drops and mounts with pass/fail reasons technicians see immediately."
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "label": "Media & entertainment",
+      "metric": "+23% catalog monetization velocity",
+      "summary": "Rights, personalization, and production workflows with provenance and talent-safe outputs.",
+      "usecases": [
+        {
+          "title": "Rights & avails negotiation support",
+          "detail": "Surface conflicting windows and territories before deals close—fewer fire drills post-sign."
+        },
+        {
+          "title": "Personalized promo copy at scale",
+          "detail": "Variant generation constrained by brand lexicon, platform limits, and compliance flags."
+        },
+        {
+          "title": "Post-production logging & search",
+          "detail": "Time-coded transcripts and shot descriptions editors can query without opening every bin."
+        },
+        {
+          "title": "Ad sales yield optimization narratives",
+          "detail": "Explain pacing and under-delivery with audience and commitment context sales trusts."
+        },
+        {
+          "title": "Piracy & leak monitoring briefs",
+          "detail": "Cluster infringement signals into takedown-ready packets with confidence notes."
+        }
+      ]
+    },
+    {
+      "id": "hospitality",
+      "label": "Hospitality & travel",
+      "metric": "+29% direct booking conversion",
+      "summary": "Guest messaging, revenue, and operations copilots that preserve brand warmth at scale.",
+      "usecases": [
+        {
+          "title": "Concierge answers grounded in property data",
+          "detail": "Hours, amenities, and local tips with sources—no invented restaurants or closed pools."
+        },
+        {
+          "title": "Dynamic pricing narrative for revenue teams",
+          "detail": "Explain demand shifts, compset moves, and constraints your GM can defend in standups."
+        },
+        {
+          "title": "Housekeeping & maintenance routing",
+          "detail": "Prioritize rooms and assets from PMS signals and guest sentiment without burning staff."
+        },
+        {
+          "title": "Group & event RFP response drafting",
+          "detail": "First-pass proposals from similar wins; sales edits rates and terms, not boilerplate."
+        },
+        {
+          "title": "Loyalty churn intervention playbooks",
+          "detail": "Cohort reasons in plain language with pre-approved win-back offers and messaging."
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "label": "Real estate & prop-tech",
+      "metric": "−33% lease abstraction time",
+      "summary": "Listings, leases, and transactions with structured extraction and broker-trusted summaries.",
+      "usecases": [
+        {
+          "title": "Lease abstract automation",
+          "detail": "Critical dates, options, and TI clauses surfaced with page-locked citations for counsel."
+        },
+        {
+          "title": "Investor & LP reporting narratives",
+          "detail": "Performance commentary drafted from rent rolls and budgets—analysts verify, not compose."
+        },
+        {
+          "title": "Tenant service ticket triage",
+          "detail": "Classify urgency and route to the right vendor playbook with SLA-aware suggestions."
+        },
+        {
+          "title": "Comparable sales research assist",
+          "detail": "Rank comps with transparent feature weights; brokers override with one tap and a note."
+        },
+        {
+          "title": "Facilities capex scenario modeling copy",
+          "detail": "Explain trade-offs between defer, replace, and retrofit with cost bands and risk notes."
+        }
+      ]
+    },
+    {
+      "id": "agriculture",
+      "label": "Agriculture & food",
+      "metric": "+14% yield per acre (pilot cohorts)",
+      "summary": "Field, packhouse, and supply-chain intelligence with weather, sensor, and lot traceability.",
+      "usecases": [
+        {
+          "title": "Crop stress & irrigation recommendations",
+          "detail": "Fuse satellite, soil, and forecast data into field-zone suggestions growers can override."
+        },
+        {
+          "title": "Packhouse defect & grade assist",
+          "detail": "Vision-assisted sorting with traceable thresholds aligned to buyer spec sheets."
+        },
+        {
+          "title": "Cold chain & recall trace narratives",
+          "detail": "Lot lineage from farm to shelf in minutes when audits or withdrawals hit."
+        },
+        {
+          "title": "Commodity contract clause intelligence",
+          "detail": "Basis, quality, and delivery terms highlighted before traders sign."
+        },
+        {
+          "title": "Supplier sustainability evidence packs",
+          "detail": "Assemble audit-friendly documentation from practice surveys and sensor checkpoints."
+        }
+      ]
+    },
+    {
+      "id": "automotive",
+      "label": "Automotive & mobility",
+      "metric": "−21% warranty claim rework",
+      "summary": "Aftersales, manufacturing quality, and connected-vehicle insights with OEM guardrails.",
+      "usecases": [
+        {
+          "title": "Warranty claim narrative assist",
+          "detail": "Technician notes, DTCs, and service history structured for adjudication speed."
+        },
+        {
+          "title": "Dealer parts & service advisor copilot",
+          "detail": "VIN-grounded answers on campaigns, recalls, and fitment—fewer comebacks, happier CSI."
+        },
+        {
+          "title": "Battery & powertrain anomaly mining",
+          "detail": "Fleet telematics clustered into engineering-ready briefs with repro hints."
+        },
+        {
+          "title": "Supplier quality CAPA acceleration",
+          "detail": "PPAP gaps and line-stop correlations summarized for joint improvement workshops."
+        },
+        {
+          "title": "Mobility subscription billing explanations",
+          "detail": "Usage, overages, and plan changes in language subscribers understand on first read."
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "label": "Public sector",
+      "metric": "−40% citizen inquiry handle time",
+      "summary": "Permitting, benefits, and field programs with accessibility, audit trails, and policy grounding.",
+      "usecases": [
+        {
+          "title": "Benefits eligibility explainers",
+          "detail": "Plain-language outcomes with links to authoritative policy text and next steps."
+        },
+        {
+          "title": "Permit & license application completeness",
+          "detail": "Missing fields and jurisdictional requirements flagged before caseworkers touch the file."
+        },
+        {
+          "title": "FOIA & records request triage",
+          "detail": "Cluster similar asks and suggest redaction patterns under your retention rules."
+        },
+        {
+          "title": "Inspection report drafting assist",
+          "detail": "Structured violations and photos turned into consistent notices inspectors edit lightly."
+        },
+        {
+          "title": "Grant narrative & compliance monitoring",
+          "detail": "Track milestones and draft status reports from program data with citation to award terms."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education & research",
+      "metric": "+18% learner completion (cohorts)",
+      "summary": "Personalization, operations, and research integrity without replacing educators' judgment.",
+      "usecases": [
+        {
+          "title": "Adaptive study plans with guardrails",
+          "detail": "Recommend next modules from mastery signals within curriculum maps instructors approve."
+        },
+        {
+          "title": "Financial aid & registrar Q&A",
+          "detail": "Grounded answers on deadlines, holds, and packaging—escalation paths baked in."
+        },
+        {
+          "title": "Research admin & IRB packet assist",
+          "detail": "Assemble consistent protocol sections from prior approved studies where policy allows."
+        },
+        {
+          "title": "Campus facilities & work order triage",
+          "detail": "Classroom and dorm issues classified and routed with SLA hints for trades teams."
+        },
+        {
+          "title": "Alumni engagement message drafting",
+          "detail": "Segment-aware outreach constrained by brand voice and privacy preferences."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "label": "Legal services",
+      "metric": "−35% first-pass review hours",
+      "summary": "Discovery, contracts, and matter management copilots with privilege-aware workflows.",
+      "usecases": [
+        {
+          "title": "Privilege & responsiveness predictions",
+          "detail": "Rank doc batches with transparent cues; attorneys confirm—not auto-produce."
+        },
+        {
+          "title": "Contract playbooks & deviation lists",
+          "detail": "Compare drafts to gold templates; redlines grouped by risk theme for faster partner review."
+        },
+        {
+          "title": "Deposition prep issue outlines",
+          "detail": "Chronologies from transcripts and exhibits with linked citations for trial teams."
+        },
+        {
+          "title": "Client intake narrative structuring",
+          "detail": "Turn free-text stories into elements mapped to practice-area templates."
+        },
+        {
+          "title": "Billing narrative & WIP forecasting",
+          "detail": "Explain write-downs and staffing scenarios partners can send to clients with confidence."
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "label": "Construction & engineering",
+      "metric": "−24% RFI cycle time",
+      "summary": "Jobsite, design, and commercial copilots that respect drawings, specs, and safety rules.",
+      "usecases": [
+        {
+          "title": "RFI & submittal drafting from specs",
+          "detail": "Structured questions with section references; superseded drawings flagged automatically."
+        },
+        {
+          "title": "Daily report photo understanding",
+          "detail": "Weather, crew counts, and progress notes summarized for owners and insurers."
+        },
+        {
+          "title": "Schedule risk narratives",
+          "detail": "Delay drivers ranked with predecessor logic GCs can present in OAC meetings."
+        },
+        {
+          "title": "Safety observation clustering",
+          "detail": "Near-miss themes and training recommendations without blaming individuals by name."
+        },
+        {
+          "title": "Change order impact summaries",
+          "detail": "Scope, cost, and schedule deltas in one brief executives approve faster."
+        }
+      ]
+    },
+    {
+      "id": "pharma",
+      "label": "Pharmaceuticals & life sciences",
+      "metric": "−31% medical writing cycle time",
+      "summary": "R&D, quality, and medical affairs with controlled vocabularies and audit-ready lineage.",
+      "usecases": [
+        {
+          "title": "Clinical study report section drafting",
+          "detail": "Tables and narratives from stats outputs with explicit human medical writer sign-off."
+        },
+        {
+          "title": "Pharmacovigilance case processing assist",
+          "detail": "Narratives from ICSR fields with missing-element detection before submission."
+        },
+        {
+          "title": "Quality deviation investigation briefs",
+          "detail": "Batch records and lab data fused into timelines QA uses for root cause workshops."
+        },
+        {
+          "title": "Labeling change impact summaries",
+          "detail": "Diffs across regions with references to health authority correspondence."
+        },
+        {
+          "title": "Medical inquiry response drafting",
+          "detail": "Cited answers from approved labeling and medical information standards."
+        }
+      ]
+    },
+    {
+      "id": "aerospace",
+      "label": "Aerospace & defense",
+      "metric": "−22% nonconformance closure time",
+      "summary": "Program, sustainment, and compliance copilots with export-control and classification hygiene.",
+      "usecases": [
+        {
+          "title": "Nonconformance & AS9100 narrative assist",
+          "detail": "Structured NC text from measurements and travelers; maintainers add disposition, not format."
+        },
+        {
+          "title": "MRO work package generation",
+          "detail": "Task cards from engineering orders with tool and skill hints for line leads."
+        },
+        {
+          "title": "Supply chain risk briefings",
+          "detail": "Single-source and obsolescence signals summarized for program managers weekly."
+        },
+        {
+          "title": "Technical data export screening assist",
+          "detail": "Flag paragraphs that may need classification review before sharing with partners."
+        },
+        {
+          "title": "Flight operations disruption comms",
+          "detail": "Customer and crew messages drafted from slot, weather, and maintenance constraints."
+        }
+      ]
+    }
+  ]
+}

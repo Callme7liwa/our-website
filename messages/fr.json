@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "siteTitle": "NORTHLINE // Studio de systèmes IA",
+    "siteDescription": "IA de niveau production dans 20 secteurs—finance, santé, énergie, secteur public, juridique, pharma, aérospatial, et plus. Agents, vision et automatisation avec évals et gouvernance intégrées.",
+    "ogDescription": "Agence IA minimaliste chirurgicale—des systèmes, pas des slides."
+  },
+  "nav": {
+    "navigator": "Navigateur",
+    "journal": "Journal",
+    "work": "Réalisations",
+    "reviews": "Avis",
+    "about": "À propos",
+    "briefUs": "Nous contacter",
+    "systemStatus": "État du système",
+    "ok": "OK",
+    "primary": "Navigation principale"
+  },
+  "lang": {
+    "en": "English",
+    "fr": "Français",
+    "switchTo": "Changer de langue"
+  },
+  "hero": {
+    "eyebrow": "Studio de systèmes autonomes",
+    "line1": "IA chirurgicale",
+    "line2": "pour les opérateurs",
+    "line3": "qui décident.",
+    "lede": "Vingt playbooks sectoriels—de l’énergie et des télécoms au juridique, la pharma et l’aérospatial. Nous livrons agents, vision et automatisation qui bougent les KPI : cycles plus courts, moins d’incidents, clients plus satisfaits. Évals, observabilité et gouvernance dès la v1—pas en « phase 2 » sur un slide.",
+    "ctaPrimary": "Lancer un sprint",
+    "ctaSecondary": "Carte des capacités",
+    "cursorView": "VOIR",
+    "cursorRead": "LIRE"
+  },
+  "footer": {
+    "note": "Surface prête pour export statique. Remplacez `metadataBase` et les assets avant la mise en production."
+  },
+  "navigator": {
+    "kicker": "Navigateur métier",
+    "title": "Choisissez un secteur en une étape.",
+    "lede": "Ouvrez le sélecteur de type d’activité, saisissez du texte pour filtrer, puis choisissez au clic ou au clavier. La matrice se met à jour tout de suite—sans champ de recherche séparé ni menu natif.",
+    "activeMatrix": "Matrice active"
+  },
+  "combobox": {
+    "businessType": "Type d’activité",
+    "verticalFilter": "Filtre secteur",
+    "filterIndustries": "Filtrer les secteurs…",
+    "searchVerticals": "Rechercher un secteur…",
+    "allVerticals": "Tous les secteurs",
+    "everyDossier": "Tous les dossiers · {count} secteurs",
+    "footerHint": "Un seul contrôle pour les {count} secteurs—recherchez dans le menu, choisissez au clic ou au clavier.",
+    "keyboardHint": "↑↓ Entrée · Échap fermer",
+    "noMatches": "Aucun résultat. Essayez un autre terme.",
+    "ariaListFilter": "Filtrer par secteur",
+    "ariaListIndustries": "Liste des secteurs"
+  },
+  "journal": {
+    "kicker": "Journal IA",
+    "title": "Notes de terrain.",
+    "lede": "Liste éditoriale aérée. Survolez une ligne pour l’aperçu—l’image suit le curseur.",
+    "showing": "{shown} sur {total} affichés",
+    "allEntries": "Toutes les entrées du journal →",
+    "minRead": "min",
+    "cursorRead": "LIRE",
+    "indexTitle": "Journal",
+    "indexKicker": "Notes de terrain",
+    "indexHeadline": "Signaux, refus et latence.",
+    "indexLede": "Courts essais sur la façon dont nous livrons une IA qui survive aux audits, à l’astreinte et aux tableurs agressifs—sans se cacher derrière des decks."
+  },
+  "journalArticle": {
+    "back": "← Index du journal",
+    "readTime": "{minutes} min de lecture"
+  },
+  "dossiers": {
+    "kicker": "Dossiers techniques",
+    "title": "Engagements sélectionnés.",
+    "ledeBefore": "Extraits de portfolio formatés comme briefings—les tags indiquent la stack de perception, pas le storytelling marketing. Filtrez par secteur dans",
+    "archiveLink": "l’archive travaux",
+    "ledeAfter": ".",
+    "showing": "{shown} sur {total} affichés",
+    "fullArchive": "Archive travaux complète →"
+  },
+  "reviews": {
+    "kicker": "Signaux clients",
+    "defaultHeading": "Ce que disent les partenaires",
+    "defaultSub": "Des retours sur des systèmes livrés—pas des démos hypothétiques.",
+    "homeHeading": "Avis sur notre travail",
+    "homeSub": "Citations directes des sponsors qui ont vécu ces systèmes en production.",
+    "workHeading": "Avis sur ce projet",
+    "workSub": "Voix des équipes qui ont porté le build."
+  },
+  "about": {
+    "snapshotTitle": "Instantané opérationnel",
+    "snapshotBody": "Les chiffres auxquels nous nous tenons sur chaque mission—avant les modèles, avant les slides."
+  },
+  "workPage": {
+    "kicker": "Archive travaux",
+    "title": "Dossiers techniques",
+    "lede": "Filtrez par type d’activité pour voir les dossiers et les schémas de mise en œuvre que nous livrons dans ce secteur—alignés avec le Navigateur de la page d’accueil.",
+    "metaDescription": "Plus de 28 dossiers techniques dans 20 secteurs. Filtrez par vertical, recherchez des missions et lisez cinq schémas de mise en œuvre par type d’activité."
+  },
+  "workPortfolio": {
+    "kicker": "Par type d’activité",
+    "title": "Des preuves à l’échelle—dossiers, schémas et recherche.",
+    "lede": "Un menu liste chaque secteur (plus « tous »)—tapez pour affiner, puis cherchez les dossiers par titre, tag ou nom de code. Fini le mur de pastilles.",
+    "vertical": "Secteur",
+    "dossiers": "Dossiers",
+    "searchPlaceholder": "Rechercher des dossiers…",
+    "searchAria": "Rechercher des dossiers par titre, tag ou nom de code",
+    "whatWeImplement": "Ce que nous mettons en œuvre",
+    "allHint": "Choisissez un secteur pour lire les cinq schémas clés, ou restez sur",
+    "allHintMid": "Tous les secteurs",
+    "allHintAfter": "et utilisez uniquement la recherche de dossiers.",
+    "caseKicker": "Dossiers de cas",
+    "shown": "{count} affichés",
+    "suffixVertical": " · {label}",
+    "suffixSearch": " · recherche « {q} »",
+    "empty": "Aucun dossier ne correspond à ce filtre—essayez un autre secteur ou effacez la recherche."
+  },
+  "workDetail": {
+    "back": "← Archive travaux"
+  },
+  "theme": {
+    "toLight": "Passer en mode clair",
+    "toDark": "Passer en mode sombre"
+  }
+}

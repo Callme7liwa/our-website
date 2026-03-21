@@ -1,0 +1,34 @@
+[
+  {
+    "id": "rev-ledger",
+    "projectId": "ledger-core",
+    "quote": "Ils ont refusé les raccourcis sur la gouvernance. Chaque réponse était ancrée, chaque brouillon avait un circuit de validation—nous avons enfin fait confiance au copilote face aux régulateurs.",
+    "author": "Elena Marchetti",
+    "role": "Directrice des risques",
+    "org": "Continental Trust"
+  },
+  {
+    "id": "rev-vision",
+    "projectId": "vision-yard",
+    "quote": "La cour était une boîte noire après 16h. Maintenant les anomalies arrivent avec du contexte, et notre tour de contrôle agit au lieu de subir.",
+    "author": "James Okonkwo",
+    "role": "VP, opérations réseau",
+    "org": "HarborLine Freight"
+  },
+  {
+    "id": "rev-clinical",
+    "projectId": "clinical-flow",
+    "quote": "Le débit a augmenté sans épuiser les infirmières. Le flux respecte le jugement clinique—automatisation là où il faut, humains là où ça compte.",
+    "author": "Dr Amira Hassan",
+    "role": "CMIO",
+    "org": "Lakeside Health System"
+  },
+  {
+    "id": "rev-studio",
+    "projectId": null,
+    "quote": "Un mélange rare : le goût du produit, la profondeur MLOps, et la patience pour expliquer à notre direction ce que « bien » veut dire.",
+    "author": "Noah Patel",
+    "role": "Directeur produit",
+    "org": "Northbeam Analytics"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "signals-over-slides",
+    "title": "Des signaux plutôt que des slides : livrer des bancs d’éval qui survivent au réel",
+    "date": "2025-11-02",
+    "excerpt": "Pourquoi les benchmarks offline mentent, et comment nous structurons des boucles d’éval de niveau production pour les systèmes agentiques.",
+    "previewImage": "/media/journal-1.svg",
+    "readingMinutes": 6
+  },
+  {
+    "slug": "designing-for-refusal",
+    "title": "Concevoir le refus : des garde-fous qui font produit, pas politique",
+    "date": "2025-10-18",
+    "excerpt": "Patterns pour des refus transparents, une dégradation gracieuse et la confiance des opérateurs dans les copilotes à enjeux.",
+    "previewImage": "/media/journal-2.svg",
+    "readingMinutes": 5
+  },
+  {
+    "slug": "latency-budgets",
+    "title": "Budgets de latence pour les stacks multimodales",
+    "date": "2025-09-30",
+    "excerpt": "Guide de terrain sur la traçabilité, le batching et le cache quand vision, audio et texte partagent une même surface utilisateur.",
+    "previewImage": "/media/journal-3.svg",
+    "readingMinutes": 8
+  }
+]

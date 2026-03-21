@@ -1,0 +1,367 @@
+[
+  {
+    "id": "ledger-core",
+    "title": "LedgerCore — couche d’intelligence",
+    "codename": "Projet AEGIS",
+    "industries": ["finance"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Latence −46 %",
+    "summary": "Recherche ancrée sur les grands livres avec masquage et validations—les comités de risque voient les citations, pas des boîtes noires.",
+    "image": "/media/case-ledger.svg",
+    "body": [
+      "Recherche calibrée sur les schémas comptables et les bibliothèques de politiques ; chaque brouillon porte confiance, sources et file d’approbation humaine.",
+      "Des évals en mode ombre ont tourné trois cycles avant toute autonomie visible client ; le retour arrière est un interrupteur que les opérateurs comprennent."
+    ]
+  },
+  {
+    "id": "vision-yard",
+    "title": "YardVision Ops",
+    "codename": "Projet LUMEN",
+    "industries": ["logistics", "retail"],
+    "tags": ["Vision par ordinateur", "Automatisation"],
+    "metric": "Incidents −21 %",
+    "summary": "Vision en périphérie pour quais et cours—les anomalies deviennent des tickets contextualisés avant que les SLA ne glissent.",
+    "image": "/media/case-vision.svg",
+    "body": [
+      "Pipelines basse lumière sur appareil quand c’est possible ; tableaux de tour de contrôle co-conçus avec les responsables de cour."
+    ]
+  },
+  {
+    "id": "clinical-flow",
+    "title": "Orchestrateur Clinical Flow",
+    "codename": "Projet HELIX",
+    "industries": ["healthcare"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Débit +33 %",
+    "summary": "Agents cadrés sur extractions DMP et planification—les cliniciens valident chaque sortie orientée patient.",
+    "image": "/media/case-clinical.svg",
+    "body": [
+      "Garde-fous déterministes sur les transitions à risque ; l’UX d’abstention explique les données manquantes."
+    ]
+  },
+  {
+    "id": "linesight-qa",
+    "title": "LineSight Qualité & CAPA",
+    "codename": "Projet FORGE",
+    "industries": ["manufacturing"],
+    "tags": ["Vision par ordinateur", "Automatisation"],
+    "metric": "Rebut −18 %",
+    "summary": "Vision ligne de production et brouillons CAPA depuis MES/LIMS—la qualité boucle avant le week-end de reconstruction.",
+    "image": "/media/case-mfg.svg",
+    "body": [
+      "Le feedback opérateur resserre les modèles chaque semaine ; les dossiers d’audit s’assemblent à partir d’événements structurés."
+    ]
+  },
+  {
+    "id": "atlas-answers",
+    "title": "Atlas — réponses in-product",
+    "codename": "Projet BEACON",
+    "industries": ["technology"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Déviation +36 %",
+    "summary": "RAG sur docs et notes de version avec UX de refus—le support refait confiance aux escalades.",
+    "image": "/media/case-tech.svg",
+    "body": [
+      "Des signaux de fraîcheur vieillissent les réponses ; produit et support partagent un même tableau d’évals."
+    ]
+  },
+  {
+    "id": "lift-learn-commerce",
+    "title": "Lift & Learn — graphe commerce",
+    "codename": "Projet SIGNAL",
+    "industries": ["retail"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Panier moyen +12 %",
+    "summary": "Lots et tenues contraints par disponibilité et marge—le merchandising garde la main.",
+    "image": "/media/case-retail.svg",
+    "body": [
+      "Le même moteur murmure aux vendeurs en magasin avec une formulation sûre pour la marque."
+    ]
+  },
+  {
+    "id": "gridpulse-field",
+    "title": "GridPulse — copilote terrain",
+    "codename": "Projet ARC",
+    "industries": ["energy"],
+    "tags": ["LLM", "Vision par ordinateur"],
+    "metric": "Repasses −19 %",
+    "summary": "Ordres de travail enrichis de récits télémétriques—les équipes réparent du premier coup.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Enveloppes de sécurité sur chaque recommandation ; lignée SCADA jointe pour la conformité."
+    ]
+  },
+  {
+    "id": "clearcover-triage",
+    "title": "ClearCover — triage des sinistres",
+    "codename": "Projet SHIELD",
+    "industries": ["insurance"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Cycle −26 %",
+    "summary": "Dossiers FNOL ancrés dans la police—les experts arrêtent de courir après photos et clauses manquantes.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Récits de fusion fraude optionnels selon juridiction ; les humains portent la responsabilité finale."
+    ]
+  },
+  {
+    "id": "noc-weave",
+    "title": "NOC Weave — corrélation",
+    "codename": "Projet STRAND",
+    "industries": ["telecom"],
+    "tags": ["LLM", "Vision par ordinateur"],
+    "metric": "MTTR −17 %",
+    "summary": "Orages d’alarmes classés en causes probables avec contexte topologique pour le niveau 2.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Runbooks liés par hypothèse ; fenêtres de changement injectées automatiquement."
+    ]
+  },
+  {
+    "id": "rightsledger",
+    "title": "RightsLedger — disponibilités",
+    "codename": "Projet FRAME",
+    "industries": ["media"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Retravail deals −28 %",
+    "summary": "Les fenêtres territoriales conflictuelles apparaissent avant signature—le juridique revoit des diffs, pas des surprises.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Contraintes talents et plateforme encodées comme filtres durs sur le texte généré."
+    ]
+  },
+  {
+    "id": "guestline-concierge",
+    "title": "Guestline — cœur conciergerie",
+    "codename": "Projet SUITE",
+    "industries": ["hospitality"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Direct +29 %",
+    "summary": "Réponses invité ancrées sur l’établissement—pas d’équipements inventés ni d’horaires faux.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Récits revenue pour les stand-ups : compset et contraintes sur un seul écran."
+    ]
+  },
+  {
+    "id": "leaseforge-abstract",
+    "title": "LeaseForge — abstracts de baux",
+    "codename": "Projet DEED",
+    "industries": ["realestate"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Abstraction −33 %",
+    "summary": "Dates clés et options avec verrous de page—les juristes vérifient sans retaper.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Synthèses de portefeuille pour reporting LP rédigées uniquement à partir d’extraits vérifiés."
+    ]
+  },
+  {
+    "id": "fieldvue-crop",
+    "title": "FieldVue — signaux cultures",
+    "codename": "Projet HARVEST",
+    "industries": ["agriculture"],
+    "tags": ["LLM", "Vision par ordinateur"],
+    "metric": "Eau −11 %",
+    "summary": "Conseils d’irrigation par zone à partir du satellite et du sol—les producteurs corrigent en un tap.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Paquets de traçabilité rappel qui assemblent la lignée des lots quand acheteurs ou auditeurs appellent."
+    ]
+  },
+  {
+    "id": "vintrace-warranty",
+    "title": "VINtrace — bureau garantie",
+    "codename": "Projet AXLE",
+    "industries": ["automotive"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Retravail −21 %",
+    "summary": "Récits DTC + historique auxquels les arbitres OEM font confiance—les concessionnaires ont des demandes de précision plus claires.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Réponses campagnes et rappels ancrées sur instantanés nomenclature VIN."
+    ]
+  },
+  {
+    "id": "civicpath-benefits",
+    "title": "CivicPath — guide des prestations",
+    "codename": "Projet PLAZA",
+    "industries": ["government"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Traitement −40 %",
+    "summary": "Récits d’éligibilité que les citoyens comprennent—chaque paragraphe pointe vers la politique source.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Contrôles de complétude des permis réduisent le ping-pong avec les agents avant le premier examen."
+    ]
+  },
+  {
+    "id": "campusflow-aid",
+    "title": "CampusFlow — guichet d’aide",
+    "codename": "Projet QUAD",
+    "industries": ["education"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Attentes −18 %",
+    "summary": "Q&R scolarité et bourses avec explication des blocages—les étudiants escaladent avec le contexte intact.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Les plans d’études restent dans les parcours approuvés que les enseignants contrôlent."
+    ]
+  },
+  {
+    "id": "matterstack-review",
+    "title": "MatterStack Review",
+    "codename": "Projet CODEX",
+    "industries": ["legal"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Revue −35 %",
+    "summary": "Prédictions de privilège avec indices que les avocats confirment—les productions restent défendables.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Écarts de playbook regroupés par thème de risque pour des passes associés plus rapides."
+    ]
+  },
+  {
+    "id": "beamline-rfi",
+    "title": "Beamline — assistance RFI",
+    "codename": "Projet PIER",
+    "industries": ["construction"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "RFI −24 %",
+    "summary": "Questions référencées au cahier des charges—les plans obsolètes signalés avant que les sous-traitants n’envoient du bruit.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Journaux photo quotidiens deviennent des synthèses prêtes maître d’ouvrage avec météo et effectifs."
+    ]
+  },
+  {
+    "id": "labscribe-csr",
+    "title": "LabScribe — sections CSR",
+    "codename": "Projet MOLECULE",
+    "industries": ["pharma"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Brouillon −31 %",
+    "summary": "Des tableaux vers la narration pour les CSR—les writers médicaux signent chaque section publiée.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Cas PV vérifiés pour éléments ICSR manquants avant soumission réglementaire."
+    ]
+  },
+  {
+    "id": "skyroute-nc",
+    "title": "SkyRoute — non-conformités",
+    "codename": "Projet VECTOR",
+    "industries": ["aerospace"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "NC −22 %",
+    "summary": "Texte NC compatible AS9100 à partir des mesures—la disposition reste humaine.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Indices de contrôle à l’export signalent les paragraphes à revoir classification avant partenaire."
+    ]
+  },
+  {
+    "id": "fusion-treasury",
+    "title": "Fusion Treasury Signals",
+    "codename": "Projet PULSE",
+    "industries": ["finance", "technology"],
+    "tags": ["LLM", "Vision par ordinateur"],
+    "metric": "Reporting −38 %",
+    "summary": "Commentaires trésorerie et liquidité depuis ERP et flux bancaires avec explications d’écarts.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Briefings prêts CFO : chaque chiffre est cité ; les contrôleurs ajustent les hypothèses en ligne."
+    ]
+  },
+  {
+    "id": "omni-care-routing",
+    "title": "OmniCare — routage patients",
+    "codename": "Projet NEXUS",
+    "industries": ["healthcare", "insurance"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Attente −15 %",
+    "summary": "Suggestions de triage sur règles payeur et urgence clinique—les infirmières valident chaque route.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Double ancrage protocoles cliniques et pièces de couverture réduit les refus."
+    ]
+  },
+  {
+    "id": "port-authority-vision",
+    "title": "Port Authority — vision conteneurs",
+    "codename": "Projet QUAY",
+    "industries": ["logistics", "government"],
+    "tags": ["Vision par ordinateur", "Automatisation"],
+    "metric": "Séjour −12 %",
+    "summary": "Contrôles dommages et scellés au portail—preuves structurées pour douanes et transporteurs.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Masques de confidentialité sur visages et plaques ; journaux d’audit par inspection."
+    ]
+  },
+  {
+    "id": "factory-digital-twin",
+    "title": "Jumeau numérique d’usine — narrateur",
+    "codename": "Projet MIRROR",
+    "industries": ["manufacturing", "automotive"],
+    "tags": ["LLM", "Vision par ordinateur"],
+    "metric": "OEE +9 %",
+    "summary": "Passations de poste racontées depuis MES et Andon—les superviseurs scannent, ne défilent pas cinquante écrans.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Alertes de dérive jumeau quand la simulation diverge du réel au-delà du seuil."
+    ]
+  },
+  {
+    "id": "renewable-curtailment",
+    "title": "Briefings délestage renouvelable",
+    "codename": "Projet BREEZE",
+    "industries": ["energy", "technology"],
+    "tags": ["LLM", "Vision par ordinateur"],
+    "metric": "Explicabilité +100 %",
+    "summary": "Pourquoi le délestage est arrivé—en langage clair pour traders, régulateurs et communautés.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Liens vers attributions de marché, contraintes et tranches télémétriques dans un même brief."
+    ]
+  },
+  {
+    "id": "storeops-labor",
+    "title": "StoreOps — copilote main-d’œuvre",
+    "codename": "Projet SHIFT",
+    "industries": ["retail", "hospitality"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Masse salariale −8 %",
+    "summary": "Recommandations de couverture depuis trafic, événements et compétences—les managers éditent, le système explique.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Conformité au droit du travail local encodée comme contraintes dures sur les suggestions."
+    ]
+  },
+  {
+    "id": "title-clear-title",
+    "title": "TitleClear — dossiers de clôture",
+    "codename": "Projet ESCROW",
+    "industries": ["realestate", "legal"],
+    "tags": ["LLM", "Automatisation"],
+    "metric": "Clôture −14 %",
+    "summary": "Intelligence de checklist de clôture—endossements manquants signalés avant le jour du virement.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Exceptions titre résumées avec références greffe que les juristes vérifient vite."
+    ]
+  },
+  {
+    "id": "research-grant-monitor",
+    "title": "ResearchGrant Monitor",
+    "codename": "Projet AWARD",
+    "industries": ["education", "government"],
+    "tags": ["Automatisation"],
+    "metric": "Conformité +27 %",
+    "summary": "Suivi des jalons et brouillons de rapports d’état depuis les termes de la subvention—les PI éditent, n’inventent pas.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Diff automatique contre le boilerplate d’agence quand les lignes directrices changent en cours d’award."
+    ]
+  }
+]

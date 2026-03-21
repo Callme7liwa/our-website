@@ -1,0 +1,7 @@
+# Latency budgets for multimodal stacks
+
+Multimodal products do not fail on model quality alone—they fail when audio, vision, and text contend for the same few hundred milliseconds. We treat latency as a **shared budget** owned by a single thread in every design review.
+
+Instrument per segment: capture, encode, inference, post-process, and render. Cache aggressively at the boundary that preserves correctness, not convenience.
+
+When budgets are explicit, teams negotiate with data instead of opinions—and the experience feels calm instead of frantic.

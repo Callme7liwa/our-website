@@ -1,0 +1,24 @@
+{
+  "eyebrow": "À propos",
+  "headline": "Une petite équipe senior. La rigueur du grand compte.",
+  "lede": "NORTHLINE est un studio de systèmes IA. Nous aidons banques, distributeurs, systèmes de santé, assureurs, usines et équipes produit à livrer copilotes et vision par ordinateur qui passent le juridique, la sécurité et l’astreinte—sans diluer le récit.",
+  "pillars": [
+    {
+      "title": "Périmètre chirurgical",
+      "body": "Nous gagnons sur des problèmes posés clairement, des surfaces serrées et des résultats mesurables—pas sur une « transformation » floue."
+    },
+    {
+      "title": "Discipline de production",
+      "body": "Traçabilité, masquage, validations humaines et retour arrière sont des features produit, pas des pensées après coup."
+    },
+    {
+      "title": "Empathie opérationnelle",
+      "body": "Le meilleur modèle est celui que votre équipe exécute vraiment sous pression. Nous concevons pour cette réalité."
+    }
+  ],
+  "stats": [
+    { "label": "Délai médian jusqu’au pilote", "value": "6 semaines" },
+    { "label": "Programmes avec évals en prod", "value": "100 %" },
+    { "label": "Playbooks sectoriels publiés", "value": "20" }
+  ]
+}

@@ -1,0 +1,515 @@
+[
+  {
+    "id": "ledger-core",
+    "title": "LedgerCore Intelligence Layer",
+    "codename": "Project AEGIS",
+    "industries": [
+      "finance"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Latency −46%",
+    "summary": "Grounded retrieval over ledgers with redaction and approval gates—risk committees see citations, not black boxes.",
+    "image": "/media/case-ledger.svg",
+    "body": [
+      "Retrieval tuned to ledger schemas and policy libraries; every draft carries confidence, sources, and a human approval queue.",
+      "Shadow-mode evals ran three cycles before customer-facing autonomy; rollback is one switch operators understand."
+    ]
+  },
+  {
+    "id": "vision-yard",
+    "title": "YardVision Ops",
+    "codename": "Project LUMEN",
+    "industries": [
+      "logistics",
+      "retail"
+    ],
+    "tags": [
+      "Computer Vision",
+      "Automation"
+    ],
+    "metric": "Incidents −21%",
+    "summary": "Edge vision for docks and yards—exceptions become tickets with context before SLAs slip.",
+    "image": "/media/case-vision.svg",
+    "body": [
+      "Low-light pipelines on-device where possible; control-tower dashboards co-designed with yard leads."
+    ]
+  },
+  {
+    "id": "clinical-flow",
+    "title": "Clinical Flow Orchestrator",
+    "codename": "Project HELIX",
+    "industries": [
+      "healthcare"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Throughput +33%",
+    "summary": "Scoped agents across EHR extracts and scheduling—clinicians approve every patient-facing output.",
+    "image": "/media/case-clinical.svg",
+    "body": [
+      "Deterministic guards on high-risk transitions; abstain UX explains what data is missing."
+    ]
+  },
+  {
+    "id": "linesight-qa",
+    "title": "LineSight Quality & CAPA",
+    "codename": "Project FORGE",
+    "industries": [
+      "manufacturing"
+    ],
+    "tags": [
+      "Computer Vision",
+      "Automation"
+    ],
+    "metric": "Scrap −18%",
+    "summary": "Line-side vision plus CAPA drafts from MES/LIMS—quality closes loops before the weekend rebuild.",
+    "image": "/media/case-mfg.svg",
+    "body": [
+      "Operator feedback tightens models weekly; audit packets assemble from structured events."
+    ]
+  },
+  {
+    "id": "atlas-answers",
+    "title": "Atlas In-Product Answers",
+    "codename": "Project BEACON",
+    "industries": [
+      "technology"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Deflection +36%",
+    "summary": "Docs-and-release-notes RAG with refusal UX—support trusts escalations again.",
+    "image": "/media/case-tech.svg",
+    "body": [
+      "Freshness signals age answers; product and support share one eval dashboard."
+    ]
+  },
+  {
+    "id": "lift-learn-commerce",
+    "title": "Lift & Learn Commerce Graph",
+    "codename": "Project SIGNAL",
+    "industries": [
+      "retail"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "AOV +12%",
+    "summary": "Bundles and outfits constrained by ATP and margin—merchandising keeps control.",
+    "image": "/media/case-retail.svg",
+    "body": [
+      "Same engine whispers to associates on the floor with brand-safe phrasing."
+    ]
+  },
+  {
+    "id": "gridpulse-field",
+    "title": "GridPulse Field Copilot",
+    "codename": "Project ARC",
+    "industries": [
+      "energy"
+    ],
+    "tags": [
+      "LLM",
+      "Computer Vision"
+    ],
+    "metric": "Revisits −19%",
+    "summary": "Work orders enriched with telemetry narratives—crews fix right the first time.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Safety envelopes on every recommendation; SCADA lineage attached for compliance."
+    ]
+  },
+  {
+    "id": "clearcover-triage",
+    "title": "ClearCover Claims Triage",
+    "codename": "Project SHIELD",
+    "industries": [
+      "insurance"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Cycle −26%",
+    "summary": "Policy-grounded FNOL packages—adjusters stop chasing missing photos and clauses.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Fraud fusion narratives optional per jurisdiction; humans own final liability."
+    ]
+  },
+  {
+    "id": "noc-weave",
+    "title": "NOC Weave Correlation",
+    "codename": "Project STRAND",
+    "industries": [
+      "telecom"
+    ],
+    "tags": [
+      "LLM",
+      "Computer Vision"
+    ],
+    "metric": "MTTR −17%",
+    "summary": "Alarm storms ranked into probable causes with topology context for tier-2.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Runbooks linked per hypothesis; change windows injected automatically."
+    ]
+  },
+  {
+    "id": "rightsledger",
+    "title": "RightsLedger Avails",
+    "codename": "Project FRAME",
+    "industries": [
+      "media"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Deal rework −28%",
+    "summary": "Conflicting territory windows surface before signature—legal reviews diffs, not surprises.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Talent and platform constraints encoded as hard filters on generated copy."
+    ]
+  },
+  {
+    "id": "guestline-concierge",
+    "title": "Guestline Concierge Core",
+    "codename": "Project SUITE",
+    "industries": [
+      "hospitality"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Direct +29%",
+    "summary": "Property-grounded guest answers—no invented amenities or wrong hours.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Revenue narratives for standups explain compset and constraint in one screen."
+    ]
+  },
+  {
+    "id": "leaseforge-abstract",
+    "title": "LeaseForge Abstract",
+    "codename": "Project DEED",
+    "industries": [
+      "realestate"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Abstraction −33%",
+    "summary": "Critical dates and options with page locks—counsel verifies, doesn't retype.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Portfolio rollups for LP reporting drafted from verified extracts only."
+    ]
+  },
+  {
+    "id": "fieldvue-crop",
+    "title": "FieldVue Crop Signals",
+    "codename": "Project HARVEST",
+    "industries": [
+      "agriculture"
+    ],
+    "tags": [
+      "LLM",
+      "Computer Vision"
+    ],
+    "metric": "Water −11%",
+    "summary": "Zone-level irrigation hints from satellite and soil—growers override with one tap.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Recall trace packs assemble lot lineage when buyers or auditors call."
+    ]
+  },
+  {
+    "id": "vintrace-warranty",
+    "title": "VINtrace Warranty Desk",
+    "codename": "Project AXLE",
+    "industries": [
+      "automotive"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Rework −21%",
+    "summary": "DTC + history narratives OEM adjudicators trust—dealers get clearer asks-back.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Campaign and recall answers grounded on VIN BOM snapshots."
+    ]
+  },
+  {
+    "id": "civicpath-benefits",
+    "title": "CivicPath Benefits Guide",
+    "codename": "Project PLAZA",
+    "industries": [
+      "government"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Handle −40%",
+    "summary": "Eligibility stories citizens understand—every paragraph links to source policy.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Permit completeness checks cut caseworker ping-pong before first review."
+    ]
+  },
+  {
+    "id": "campusflow-aid",
+    "title": "CampusFlow Aid Desk",
+    "codename": "Project QUAD",
+    "industries": [
+      "education"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Hold −18%",
+    "summary": "Registrar and aid Q&A with holds explained—students escalate with context intact.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Study plans stay inside approved curriculum maps instructors control."
+    ]
+  },
+  {
+    "id": "matterstack-review",
+    "title": "MatterStack Review",
+    "codename": "Project CODEX",
+    "industries": [
+      "legal"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Review −35%",
+    "summary": "Privilege predictions with cues attorneys confirm—production sets stay defensible.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Playbook deviations grouped by risk theme for faster partner passes."
+    ]
+  },
+  {
+    "id": "beamline-rfi",
+    "title": "Beamline RFI Assist",
+    "codename": "Project PIER",
+    "industries": [
+      "construction"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "RFI −24%",
+    "summary": "Spec-referenced questions superseded drawings flag before subs submit noise.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Daily photo logs turn into owner-ready summaries with weather and crew context."
+    ]
+  },
+  {
+    "id": "labscribe-csr",
+    "title": "LabScribe CSR Sections",
+    "codename": "Project MOLECULE",
+    "industries": [
+      "pharma"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Draft −31%",
+    "summary": "Tables-to-narrative for CSRs—medical writers sign every section that ships.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "PV cases checked for missing ICSR elements before regulatory submission."
+    ]
+  },
+  {
+    "id": "skyroute-nc",
+    "title": "SkyRoute Nonconformance",
+    "codename": "Project VECTOR",
+    "industries": [
+      "aerospace"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "NC −22%",
+    "summary": "AS9100-friendly NC text from measurements—disposition stays human-owned.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Export-control hints flag paragraphs for classification review before partner share."
+    ]
+  },
+  {
+    "id": "fusion-treasury",
+    "title": "Fusion Treasury Signals",
+    "codename": "Project PULSE",
+    "industries": [
+      "finance",
+      "technology"
+    ],
+    "tags": [
+      "LLM",
+      "Computer Vision"
+    ],
+    "metric": "Reporting −38%",
+    "summary": "Cash and liquidity commentary drafted from ERP and bank feeds with variance explanations.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "CFO-ready briefings cite every figure; controllers adjust assumptions inline."
+    ]
+  },
+  {
+    "id": "omni-care-routing",
+    "title": "OmniCare Patient Routing",
+    "codename": "Project NEXUS",
+    "industries": [
+      "healthcare",
+      "insurance"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Wait −15%",
+    "summary": "Triage suggestions across payer rules and clinical urgency—nurses approve every route.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Dual grounding on clinical protocols and coverage artifacts reduces denials."
+    ]
+  },
+  {
+    "id": "port-authority-vision",
+    "title": "Port Authority Container Vision",
+    "codename": "Project QUAY",
+    "industries": [
+      "logistics",
+      "government"
+    ],
+    "tags": [
+      "Computer Vision",
+      "Automation"
+    ],
+    "metric": "Dwell −12%",
+    "summary": "Damage and seal checks at gate—structured evidence for customs and carriers.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Privacy masks on faces and plates; audit logs per inspection."
+    ]
+  },
+  {
+    "id": "factory-digital-twin",
+    "title": "Factory Digital Twin Narrator",
+    "codename": "Project MIRROR",
+    "industries": [
+      "manufacturing",
+      "automotive"
+    ],
+    "tags": [
+      "LLM",
+      "Computer Vision"
+    ],
+    "metric": "OEE +9%",
+    "summary": "Shift handoffs narrated from MES and Andon—supervisors scan, don't scroll fifty screens.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Twin drift alerts when simulation diverges from line actuals beyond threshold."
+    ]
+  },
+  {
+    "id": "renewable-curtailment",
+    "title": "Renewable Curtailment Briefings",
+    "codename": "Project BREEZE",
+    "industries": [
+      "energy",
+      "technology"
+    ],
+    "tags": [
+      "LLM",
+      "Computer Vision"
+    ],
+    "metric": "Explainability +100%",
+    "summary": "Why curtailment happened—in plain language for traders, regulators, and communities.",
+    "image": "/media/case-pattern-3.svg",
+    "body": [
+      "Links to market awards, constraints, and telemetry slices in one brief."
+    ]
+  },
+  {
+    "id": "storeops-labor",
+    "title": "StoreOps Labor Copilot",
+    "codename": "Project SHIFT",
+    "industries": [
+      "retail",
+      "hospitality"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Labor −8%",
+    "summary": "Coverage recommendations from traffic, events, and skills—managers edit, system explains.",
+    "image": "/media/case-pattern-4.svg",
+    "body": [
+      "Compliance with local labor rules encoded as hard constraints on suggestions."
+    ]
+  },
+  {
+    "id": "title-clear-title",
+    "title": "TitleClear Closing Packets",
+    "codename": "Project ESCROW",
+    "industries": [
+      "realestate",
+      "legal"
+    ],
+    "tags": [
+      "LLM",
+      "Automation"
+    ],
+    "metric": "Close −14%",
+    "summary": "Closing checklist intelligence—missing endorsements flagged before wire day.",
+    "image": "/media/case-pattern-1.svg",
+    "body": [
+      "Title exceptions summarized with recorder references counsel can verify fast."
+    ]
+  },
+  {
+    "id": "research-grant-monitor",
+    "title": "ResearchGrant Monitor",
+    "codename": "Project AWARD",
+    "industries": [
+      "education",
+      "government"
+    ],
+    "tags": [
+      "Automation"
+    ],
+    "metric": "Compliance +27%",
+    "summary": "Milestone tracking and draft status reports from award terms—PIs edit, not invent.",
+    "image": "/media/case-pattern-2.svg",
+    "body": [
+      "Automated diff against agency boilerplate when guidelines update mid-award."
+    ]
+  }
+]

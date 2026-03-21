@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "siteTitle": "NORTHLINE // AI Systems Studio",
+    "siteDescription": "Production-grade AI across 20 verticals—finance, healthcare, energy, public sector, legal, pharma, aerospace, and more. Agents, vision, and automation with evals and governance built in.",
+    "ogDescription": "Surgical minimalist AI agency—systems, not slides."
+  },
+  "nav": {
+    "navigator": "Navigator",
+    "journal": "Journal",
+    "work": "Work",
+    "reviews": "Reviews",
+    "about": "About",
+    "briefUs": "Brief us",
+    "systemStatus": "System Status",
+    "ok": "OK",
+    "primary": "Primary navigation"
+  },
+  "lang": {
+    "en": "English",
+    "fr": "Français",
+    "switchTo": "Switch language"
+  },
+  "hero": {
+    "eyebrow": "Autonomous systems studio",
+    "line1": "Surgical AI",
+    "line2": "for decisive",
+    "line3": "operators.",
+    "lede": "Twenty vertical playbooks—from energy and telecom to legal, pharma, and aerospace. We ship agents, vision, and automation that move KPIs: faster cycles, fewer incidents, happier customers. Evals, observability, and governance ship in v1—not a phase-two slide.",
+    "ctaPrimary": "Start a sprint",
+    "ctaSecondary": "Capability map",
+    "cursorView": "VIEW",
+    "cursorRead": "READ"
+  },
+  "footer": {
+    "note": "Static export–ready surface. Swap `metadataBase` and assets before production cutover."
+  },
+  "navigator": {
+    "kicker": "Business Navigator",
+    "title": "Pick a vertical in one step.",
+    "lede": "Open the business-type control, type to narrow industries, then choose with click or keyboard. The matrix updates instantly—no separate search field or native menu.",
+    "activeMatrix": "Active matrix"
+  },
+  "combobox": {
+    "businessType": "Business type",
+    "verticalFilter": "Vertical filter",
+    "filterIndustries": "Type to filter industries…",
+    "searchVerticals": "Search verticals…",
+    "allVerticals": "All verticals",
+    "everyDossier": "Every dossier · {count} verticals",
+    "footerHint": "One control for all {count} verticals—search inside the menu, pick with click or keyboard.",
+    "keyboardHint": "↑↓ Enter · Esc close",
+    "noMatches": "No matches. Try another term.",
+    "ariaListFilter": "Filter by vertical",
+    "ariaListIndustries": "Industry list"
+  },
+  "journal": {
+    "kicker": "AI Journal",
+    "title": "Notes from the field.",
+    "lede": "Editorial list with generous whitespace. Hover a row to preview—image tracks your cursor.",
+    "showing": "Showing {shown} of {total}",
+    "allEntries": "All journal entries →",
+    "minRead": "min",
+    "cursorRead": "READ",
+    "indexTitle": "Journal",
+    "indexKicker": "Field notes",
+    "indexHeadline": "Signals, refusals, and latency.",
+    "indexLede": "Short essays on how we ship AI that survives audits, on-call, and angry spreadsheets—without hiding behind decks."
+  },
+  "journalArticle": {
+    "back": "← Journal index",
+    "readTime": "{minutes} min read"
+  },
+  "dossiers": {
+    "kicker": "Technical dossiers",
+    "title": "Selected engagements.",
+    "ledeBefore": "Portfolio slices formatted as briefing artifacts—tags state the sensing stack, not the marketing story. Filter by vertical on the",
+    "archiveLink": "work archive",
+    "ledeAfter": ".",
+    "showing": "Showing {shown} of {total}",
+    "fullArchive": "Full work archive →"
+  },
+  "reviews": {
+    "kicker": "Client signals",
+    "defaultHeading": "What partners say",
+    "defaultSub": "Reviews tied to shipped systems—not hypothetical demos.",
+    "homeHeading": "Reviews on our work",
+    "homeSub": "Direct quotes from sponsors who lived with these systems in production.",
+    "workHeading": "Reviews on this work",
+    "workSub": "Voices from the teams who sponsored the build."
+  },
+  "about": {
+    "snapshotTitle": "Operating snapshot",
+    "snapshotBody": "Numbers we hold ourselves to on every engagement—before models, before slides."
+  },
+  "workPage": {
+    "kicker": "Work archive",
+    "title": "Technical dossiers",
+    "lede": "Filter by business type to see dossiers and the implementation patterns we ship in that vertical—aligned with the Navigator on the home page.",
+    "metaDescription": "28+ technical dossiers across 20 industries. Filter by vertical, search engagements, and read five implementation patterns per business type."
+  },
+  "workPortfolio": {
+    "kicker": "By business type",
+    "title": "Proof at scale—dossiers, patterns, and search.",
+    "lede": "One menu lists every vertical (plus “all”)—type to narrow, then search dossiers by title, tag, or codename. No wall of pills.",
+    "vertical": "Vertical",
+    "dossiers": "Dossiers",
+    "searchPlaceholder": "Search dossiers…",
+    "searchAria": "Search dossiers by title, tag, or codename",
+    "whatWeImplement": "What we implement",
+    "allHint": "Pick a vertical to read the five core implementation patterns, or stay on",
+    "allHintMid": "All verticals",
+    "allHintAfter": "and use dossier search only.",
+    "caseKicker": "Case dossiers",
+    "shown": "{count} shown",
+    "suffixVertical": " · {label}",
+    "suffixSearch": " · search “{q}”",
+    "empty": "No dossiers match this filter—try another vertical or clear the search."
+  },
+  "workDetail": {
+    "back": "← Work archive"
+  },
+  "theme": {
+    "toLight": "Switch to light mode",
+    "toDark": "Switch to dark mode"
+  }
+}
