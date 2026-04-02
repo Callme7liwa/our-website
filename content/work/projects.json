@@ -12,7 +12,7 @@
     ],
     "metric": "Latency −46%",
     "summary": "Grounded retrieval over ledgers with redaction and approval gates—risk committees see citations, not black boxes.",
-    "image": "/media/case-ledger.svg",
+    "image": "/media/project-1.png",
     "body": [
       "Retrieval tuned to ledger schemas and policy libraries; every draft carries confidence, sources, and a human approval queue.",
       "Shadow-mode evals ran three cycles before customer-facing autonomy; rollback is one switch operators understand."
@@ -32,7 +32,7 @@
     ],
     "metric": "Incidents −21%",
     "summary": "Edge vision for docks and yards—exceptions become tickets with context before SLAs slip.",
-    "image": "/media/case-vision.svg",
+    "image": "/media/project-2.png",
     "body": [
       "Low-light pipelines on-device where possible; control-tower dashboards co-designed with yard leads."
     ]
@@ -50,7 +50,7 @@
     ],
     "metric": "Throughput +33%",
     "summary": "Scoped agents across EHR extracts and scheduling—clinicians approve every patient-facing output.",
-    "image": "/media/case-clinical.svg",
+    "image": "/media/project-3.png",
     "body": [
       "Deterministic guards on high-risk transitions; abstain UX explains what data is missing."
     ]
@@ -68,7 +68,7 @@
     ],
     "metric": "Scrap −18%",
     "summary": "Line-side vision plus CAPA drafts from MES/LIMS—quality closes loops before the weekend rebuild.",
-    "image": "/media/case-mfg.svg",
+    "image": "/media/project-4.png",
     "body": [
       "Operator feedback tightens models weekly; audit packets assemble from structured events."
     ]
@@ -86,7 +86,7 @@
     ],
     "metric": "Deflection +36%",
     "summary": "Docs-and-release-notes RAG with refusal UX—support trusts escalations again.",
-    "image": "/media/case-tech.svg",
+    "image": "/media/project-5.png",
     "body": [
       "Freshness signals age answers; product and support share one eval dashboard."
     ]
@@ -104,7 +104,7 @@
     ],
     "metric": "AOV +12%",
     "summary": "Bundles and outfits constrained by ATP and margin—merchandising keeps control.",
-    "image": "/media/case-retail.svg",
+    "image": "/media/project-6.png",
     "body": [
       "Same engine whispers to associates on the floor with brand-safe phrasing."
     ]
@@ -122,7 +122,7 @@
     ],
     "metric": "Revisits −19%",
     "summary": "Work orders enriched with telemetry narratives—crews fix right the first time.",
-    "image": "/media/case-pattern-1.svg",
+    "image": "/media/project-7.png",
     "body": [
       "Safety envelopes on every recommendation; SCADA lineage attached for compliance."
     ]
@@ -140,7 +140,7 @@
     ],
     "metric": "Cycle −26%",
     "summary": "Policy-grounded FNOL packages—adjusters stop chasing missing photos and clauses.",
-    "image": "/media/case-pattern-2.svg",
+    "image": "/media/project-8.png",
     "body": [
       "Fraud fusion narratives optional per jurisdiction; humans own final liability."
     ]
@@ -158,7 +158,7 @@
     ],
     "metric": "MTTR −17%",
     "summary": "Alarm storms ranked into probable causes with topology context for tier-2.",
-    "image": "/media/case-pattern-3.svg",
+    "image": "/media/project-9.png",
     "body": [
       "Runbooks linked per hypothesis; change windows injected automatically."
     ]
@@ -176,7 +176,7 @@
     ],
     "metric": "Deal rework −28%",
     "summary": "Conflicting territory windows surface before signature—legal reviews diffs, not surprises.",
-    "image": "/media/case-pattern-4.svg",
+    "image": "/media/project-10.png",
     "body": [
       "Talent and platform constraints encoded as hard filters on generated copy."
     ]
@@ -194,7 +194,7 @@
     ],
     "metric": "Direct +29%",
     "summary": "Property-grounded guest answers—no invented amenities or wrong hours.",
-    "image": "/media/case-pattern-1.svg",
+    "image": "/media/project-11.png",
     "body": [
       "Revenue narratives for standups explain compset and constraint in one screen."
     ]
@@ -212,7 +212,7 @@
     ],
     "metric": "Abstraction −33%",
     "summary": "Critical dates and options with page locks—counsel verifies, doesn't retype.",
-    "image": "/media/case-pattern-2.svg",
+    "image": "/media/project-12.png",
     "body": [
       "Portfolio rollups for LP reporting drafted from verified extracts only."
     ]
@@ -230,7 +230,7 @@
     ],
     "metric": "Water −11%",
     "summary": "Zone-level irrigation hints from satellite and soil—growers override with one tap.",
-    "image": "/media/case-pattern-3.svg",
+    "image": "/media/project-13.png",
     "body": [
       "Recall trace packs assemble lot lineage when buyers or auditors call."
     ]
@@ -248,7 +248,7 @@
     ],
     "metric": "Rework −21%",
     "summary": "DTC + history narratives OEM adjudicators trust—dealers get clearer asks-back.",
-    "image": "/media/case-pattern-4.svg",
+    "image": "/media/project-14.png",
     "body": [
       "Campaign and recall answers grounded on VIN BOM snapshots."
     ]
@@ -266,7 +266,7 @@
     ],
     "metric": "Handle −40%",
     "summary": "Eligibility stories citizens understand—every paragraph links to source policy.",
-    "image": "/media/case-pattern-1.svg",
+    "image": "/media/project-15.png",
     "body": [
       "Permit completeness checks cut caseworker ping-pong before first review."
     ]
@@ -284,7 +284,7 @@
     ],
     "metric": "Hold −18%",
     "summary": "Registrar and aid Q&A with holds explained—students escalate with context intact.",
-    "image": "/media/case-pattern-2.svg",
+    "image": "/media/project-16.png",
     "body": [
       "Study plans stay inside approved curriculum maps instructors control."
     ]
@@ -302,7 +302,7 @@
     ],
     "metric": "Review −35%",
     "summary": "Privilege predictions with cues attorneys confirm—production sets stay defensible.",
-    "image": "/media/case-pattern-3.svg",
+    "image": "/media/project-17.png",
     "body": [
       "Playbook deviations grouped by risk theme for faster partner passes."
     ]
@@ -320,7 +320,7 @@
     ],
     "metric": "RFI −24%",
     "summary": "Spec-referenced questions superseded drawings flag before subs submit noise.",
-    "image": "/media/case-pattern-4.svg",
+    "image": "/media/project-18.png",
     "body": [
       "Daily photo logs turn into owner-ready summaries with weather and crew context."
     ]
@@ -338,7 +338,7 @@
     ],
     "metric": "Draft −31%",
     "summary": "Tables-to-narrative for CSRs—medical writers sign every section that ships.",
-    "image": "/media/case-pattern-1.svg",
+    "image": "/media/project-19.png",
     "body": [
       "PV cases checked for missing ICSR elements before regulatory submission."
     ]
@@ -356,7 +356,7 @@
     ],
     "metric": "NC −22%",
     "summary": "AS9100-friendly NC text from measurements—disposition stays human-owned.",
-    "image": "/media/case-pattern-2.svg",
+    "image": "/media/project-20.png",
     "body": [
       "Export-control hints flag paragraphs for classification review before partner share."
     ]
@@ -375,7 +375,7 @@
     ],
     "metric": "Reporting −38%",
     "summary": "Cash and liquidity commentary drafted from ERP and bank feeds with variance explanations.",
-    "image": "/media/case-pattern-3.svg",
+    "image": "/media/project-21.png",
     "body": [
       "CFO-ready briefings cite every figure; controllers adjust assumptions inline."
     ]
@@ -394,7 +394,7 @@
     ],
     "metric": "Wait −15%",
     "summary": "Triage suggestions across payer rules and clinical urgency—nurses approve every route.",
-    "image": "/media/case-pattern-4.svg",
+    "image": "/media/project-22.png",
     "body": [
       "Dual grounding on clinical protocols and coverage artifacts reduces denials."
     ]
@@ -413,7 +413,7 @@
     ],
     "metric": "Dwell −12%",
     "summary": "Damage and seal checks at gate—structured evidence for customs and carriers.",
-    "image": "/media/case-pattern-1.svg",
+    "image": "/media/project-23.png",
     "body": [
       "Privacy masks on faces and plates; audit logs per inspection."
     ]
@@ -432,7 +432,7 @@
     ],
     "metric": "OEE +9%",
     "summary": "Shift handoffs narrated from MES and Andon—supervisors scan, don't scroll fifty screens.",
-    "image": "/media/case-pattern-2.svg",
+    "image": "/media/project-24.png",
     "body": [
       "Twin drift alerts when simulation diverges from line actuals beyond threshold."
     ]
@@ -451,7 +451,7 @@
     ],
     "metric": "Explainability +100%",
     "summary": "Why curtailment happened—in plain language for traders, regulators, and communities.",
-    "image": "/media/case-pattern-3.svg",
+    "image": "/media/project-25.png",
     "body": [
       "Links to market awards, constraints, and telemetry slices in one brief."
     ]
@@ -470,7 +470,7 @@
     ],
     "metric": "Labor −8%",
     "summary": "Coverage recommendations from traffic, events, and skills—managers edit, system explains.",
-    "image": "/media/case-pattern-4.svg",
+    "image": "/media/project-26.png",
     "body": [
       "Compliance with local labor rules encoded as hard constraints on suggestions."
     ]
@@ -489,7 +489,7 @@
     ],
     "metric": "Close −14%",
     "summary": "Closing checklist intelligence—missing endorsements flagged before wire day.",
-    "image": "/media/case-pattern-1.svg",
+    "image": "/media/project-27.png",
     "body": [
       "Title exceptions summarized with recorder references counsel can verify fast."
     ]
@@ -507,7 +507,7 @@
     ],
     "metric": "Compliance +27%",
     "summary": "Milestone tracking and draft status reports from award terms—PIs edit, not invent.",
-    "image": "/media/case-pattern-2.svg",
+    "image": "/media/project-28.png",
     "body": [
       "Automated diff against agency boilerplate when guidelines update mid-award."
     ]

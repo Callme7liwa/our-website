@@ -1,24 +1,50 @@
 {
   "eyebrow": "About",
-  "headline": "A small senior team. Enterprise-grade rigor.",
-  "lede": "NORTHLINE is an AI systems studio. We help banks, retailers, health systems, carriers, factories, and product teams ship copilots and computer vision that pass legal, security, and on-call—without watering down the story.",
+  "headline": "IntelliSoft Agency builds strategic digital assets.",
+  "lede": "Welcome to IntelliSoft Agency. We are a modern development agency at the intersection of custom software and AI. We operate as a technical partner, not just a vendor, and turn business goals into secure, scalable, user-centric products with measurable ROI.",
   "pillars": [
     {
-      "title": "Surgical scope",
-      "body": "We win on crisp problem statements, tight surfaces, and measurable outcomes—not vague transformation."
+      "title": "A true partnership",
+      "body": "We integrate with your team, communicate proactively, and stay fully transparent from discovery to delivery."
     },
     {
-      "title": "Production discipline",
-      "body": "Tracing, redaction, human approvals, and rollback paths are product features, not afterthoughts."
+      "title": "Business-focused results",
+      "body": "Every sprint starts from your business objective. Success is measured by outcomes, not output volume."
     },
     {
-      "title": "Operator empathy",
-      "body": "The best model is the one your team will actually run under pressure. We design for that reality."
+      "title": "Future-proof quality",
+      "body": "We build with clean architecture and maintainable code so your platform remains stable, secure, and ready to scale."
     }
   ],
+  "servicesTitle": "Core services",
+  "services": [
+    "SaaS Building",
+    "MVP Building",
+    "Vitrine Website Development",
+    "Custom Software and Web Development",
+    "Mobile App Development",
+    "AI and Automation Solutions",
+    "Data Extraction and ETL",
+    "Data Analysis and Testing"
+  ],
+  "skillsTitle": "Key skills",
+  "skills": [
+    "Web Development",
+    "TypeScript",
+    "Python",
+    "React",
+    "Node.js",
+    "Angular",
+    "Java",
+    "Spring Boot",
+    "Machine Learning",
+    "Deep Learning",
+    "Data Mining",
+    "Data Extraction"
+  ],
   "stats": [
-    { "label": "Median time-to-pilot", "value": "6 weeks" },
-    { "label": "Programs with live evals", "value": "100%" },
-    { "label": "Vertical playbooks live", "value": "20" }
+    { "label": "Completed jobs", "value": "32" },
+    { "label": "In progress", "value": "6" },
+    { "label": "Average rating", "value": "5.0/5" }
   ]
 }

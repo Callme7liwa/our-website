@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteTitle": "NORTHLINE // Studio de systèmes IA",
-    "siteDescription": "IA de niveau production dans 20 secteurs—finance, santé, énergie, secteur public, juridique, pharma, aérospatial, et plus. Agents, vision et automatisation avec évals et gouvernance intégrées.",
-    "ogDescription": "Agence IA minimaliste chirurgicale—des systèmes, pas des slides."
+    "siteTitle": "IntelliSoft Agency",
+    "siteDescription": "IntelliSoft Agency livre des logiciels sur mesure, des apps web et mobiles, et des automatisations IA centrees sur des resultats business mesurables.",
+    "ogDescription": "Des solutions software et IA orientees business pour une croissance concrete."
   },
   "nav": {
     "navigator": "Navigateur",
@@ -25,7 +25,7 @@
     "line1": "IA chirurgicale",
     "line2": "pour les opérateurs",
     "line3": "qui décident.",
-    "lede": "Vingt playbooks sectoriels—de l’énergie et des télécoms au juridique, la pharma et l’aérospatial. Nous livrons agents, vision et automatisation qui bougent les KPI : cycles plus courts, moins d’incidents, clients plus satisfaits. Évals, observabilité et gouvernance dès la v1—pas en « phase 2 » sur un slide.",
+    "lede": "Nous construisons d'abord des plateformes SaaS, des MVP et des sites vitrines. Ensuite, nous accelerons avec agents IA, vision et automatisation pour ameliorer les KPI: cycles plus courts, moins d'incidents et clients plus satisfaits.",
     "ctaPrimary": "Lancer un sprint",
     "ctaSecondary": "Carte des capacités",
     "cursorView": "VOIR",
@@ -83,6 +83,9 @@
     "kicker": "Signaux clients",
     "defaultHeading": "Ce que disent les partenaires",
     "defaultSub": "Des retours sur des systèmes livrés—pas des démos hypothétiques.",
+    "topBadge": "Top avis",
+    "topSub": "Impacts les plus forts observes en production",
+    "featuredTag": "Signal mis en avant",
     "homeHeading": "Avis sur notre travail",
     "homeSub": "Citations directes des sponsors qui ont vécu ces systèmes en production.",
     "workHeading": "Avis sur ce projet",
@@ -117,7 +120,46 @@
     "empty": "Aucun dossier ne correspond à ce filtre—essayez un autre secteur ou effacez la recherche."
   },
   "workDetail": {
-    "back": "← Archive travaux"
+    "back": "← Archive travaux",
+    "kicker": "Dossier d'execution",
+    "visualLabel": "Surface de deploiement en production",
+    "snapshot": {
+      "metric": "Signal",
+      "vertical": "Perimetre sectoriel",
+      "stack": "Pile de capacites"
+    },
+    "narrative": {
+      "kicker": "Du brief a la production",
+      "title": "Comment ce projet a ete construit de bout en bout.",
+      "lede": "Les sections ci-dessous detaillent l'histoire au-dela des points forts, pour comprendre le mandat, l'architecture systeme et l'impact metier mesurable."
+    },
+    "sections": {
+      "mandate": {
+        "kicker": "01 Mandat",
+        "title": "Ce que l'equipe devait resoudre"
+      },
+      "system": {
+        "kicker": "02 Conception systeme",
+        "title": "Comment la solution a ete assemblee"
+      },
+      "impact": {
+        "kicker": "03 Impact operationnel",
+        "title": "Ce qui a change au quotidien"
+      }
+    },
+    "generated": {
+      "systemIntro": "La conception de production a combine les contraintes metier de {industries} avec une pile {tags}, pour equilibrer vitesse, tracabilite et controle operateur.",
+      "systemFallback": "La livraison incluait des points de gouvernance, des garde-fous de deploiement et des rituels de passation entre equipes pour fluidifier l'adoption.",
+      "impactIntro": "Le KPI principal a evolue jusqu'a {metric}, avec une validation face aux operations de reference avant extension a grande echelle.",
+      "impactFallback": "Apres la mise en service, les equipes ont suivi qualite et fiabilite en revues hebdomadaires pour consolider les gains dans la duree."
+    },
+    "cta": {
+      "kicker": "Prochaine etape",
+      "title": "Besoin d'une page projet avec ce niveau de clarte et d'elan ?",
+      "body": "Nous pouvons aligner vos objectifs operationnels sur un parcours de mise en oeuvre similaire, avec une architecture robuste et un reporting actionnable.",
+      "primary": "Explorer plus de dossiers",
+      "secondary": "Notre mode operatoire"
+    }
   },
   "theme": {
     "toLight": "Passer en mode clair",

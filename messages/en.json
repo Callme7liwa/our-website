@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteTitle": "NORTHLINE // AI Systems Studio",
-    "siteDescription": "Production-grade AI across 20 verticals—finance, healthcare, energy, public sector, legal, pharma, aerospace, and more. Agents, vision, and automation with evals and governance built in.",
-    "ogDescription": "Surgical minimalist AI agency—systems, not slides."
+    "siteTitle": "IntelliSoft Agency",
+    "siteDescription": "IntelliSoft Agency delivers custom software, web and mobile apps, plus AI automation designed around measurable business outcomes.",
+    "ogDescription": "Business-first software and AI solutions built for real-world growth."
   },
   "nav": {
     "navigator": "Navigator",
@@ -25,7 +25,7 @@
     "line1": "Surgical AI",
     "line2": "for decisive",
     "line3": "operators.",
-    "lede": "Twenty vertical playbooks—from energy and telecom to legal, pharma, and aerospace. We ship agents, vision, and automation that move KPIs: faster cycles, fewer incidents, happier customers. Evals, observability, and governance ship in v1—not a phase-two slide.",
+    "lede": "We build SaaS platforms, MVPs, and vitrine websites first. Then we scale with AI agents, vision, and automation that move KPIs: faster cycles, fewer incidents, and happier customers.",
     "ctaPrimary": "Start a sprint",
     "ctaSecondary": "Capability map",
     "cursorView": "VIEW",
@@ -83,6 +83,9 @@
     "kicker": "Client signals",
     "defaultHeading": "What partners say",
     "defaultSub": "Reviews tied to shipped systems—not hypothetical demos.",
+    "topBadge": "Top reviews",
+    "topSub": "Highest-impact outcomes from operators in production",
+    "featuredTag": "Featured signal",
     "homeHeading": "Reviews on our work",
     "homeSub": "Direct quotes from sponsors who lived with these systems in production.",
     "workHeading": "Reviews on this work",
@@ -117,7 +120,46 @@
     "empty": "No dossiers match this filter—try another vertical or clear the search."
   },
   "workDetail": {
-    "back": "← Work archive"
+    "back": "← Work archive",
+    "kicker": "Execution dossier",
+    "visualLabel": "Live deployment surface",
+    "snapshot": {
+      "metric": "Signal",
+      "vertical": "Industry scope",
+      "stack": "Capability stack"
+    },
+    "narrative": {
+      "kicker": "From brief to production",
+      "title": "How this project was shaped end to end.",
+      "lede": "Each section below expands the story beyond highlights, so stakeholders can understand mandate, system architecture, and measurable business lift."
+    },
+    "sections": {
+      "mandate": {
+        "kicker": "01 Mandate",
+        "title": "What the team needed to solve"
+      },
+      "system": {
+        "kicker": "02 System design",
+        "title": "How the solution was assembled"
+      },
+      "impact": {
+        "kicker": "03 Operational impact",
+        "title": "What changed in daily operations"
+      }
+    },
+    "generated": {
+      "systemIntro": "The production design combined domain constraints from {industries} with a {tags} stack, balancing speed, traceability, and operator control.",
+      "systemFallback": "Delivery included governance checkpoints, rollout safeguards, and cross-team handoff rituals to keep adoption smooth.",
+      "impactIntro": "Primary KPI movement reached {metric}, with performance validated against baseline operations before scale-out.",
+      "impactFallback": "Post-launch, teams monitored quality and reliability in weekly operating reviews to lock in gains over time."
+    },
+    "cta": {
+      "kicker": "Next move",
+      "title": "Need a project page with this level of clarity and momentum?",
+      "body": "We can map your operating goals to a similarly structured implementation path, with production-safe architecture and decision-ready reporting.",
+      "primary": "Explore more dossiers",
+      "secondary": "How we operate"
+    }
   },
   "theme": {
     "toLight": "Switch to light mode",

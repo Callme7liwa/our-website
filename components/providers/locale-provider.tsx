@@ -16,6 +16,13 @@ type Ctx = {
 
 const LocaleContext = createContext<Ctx | null>(null);
 
+const FALLBACK_CTX: Ctx = {
+  locale: "en",
+  prefix: "/en",
+  messages: {} as Messages,
+  t: (key: string) => key,
+};
+
 export function LocaleProvider({
   locale,
   messages,
@@ -40,10 +47,7 @@ export function LocaleProvider({
 
 export function useLocaleContext() {
   const ctx = useContext(LocaleContext);
-  if (!ctx) {
-    throw new Error("useLocaleContext must be used within LocaleProvider");
-  }
-  return ctx;
+  return ctx ?? FALLBACK_CTX;
 }
 
 export function useTranslations() {

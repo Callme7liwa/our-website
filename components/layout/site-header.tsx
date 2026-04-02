@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { LangSwitcher } from "@/components/layout/lang-switcher";
 import { LocalizedLink } from "@/components/i18n/localized-link";
 import { useTranslations } from "@/components/providers/locale-provider";
@@ -11,7 +12,6 @@ export function SiteHeader() {
 
   const links = [
     { href: "/#navigator", label: t("nav.navigator") },
-    { href: "/journal", label: t("nav.journal") },
     { href: "/work", label: t("nav.work") },
     { href: "/#reviews", label: t("nav.reviews") },
     { href: "/#about", label: t("nav.about") },
@@ -19,17 +19,24 @@ export function SiteHeader() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-ghost/[0.06] bg-ink/55 backdrop-blur-xl backdrop-saturate-150">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-5 md:h-16 md:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:h-[72px] md:px-8">
         <LocalizedLink
           href="/"
-          className="group flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.28em] text-ghost/80 transition-colors hover:text-ghost"
+          className="group flex items-center gap-4 text-ghost/80 transition-colors hover:text-ghost"
         >
-          <span className="relative flex size-2">
-            <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400/35" />
-            <span className="relative inline-flex size-2 rounded-full bg-emerald-400 shadow-[0_0_14px_rgba(52,211,153,0.85)]" />
+          <span className="relative size-10 overflow-hidden rounded-lg border border-ghost/15 bg-card/60 p-1 md:size-11">
+            <Image
+              src="/logo.png"
+              alt="IntelliSoft Agency"
+              fill
+              className="object-contain p-0.5"
+              sizes="(min-width: 768px) 44px, 40px"
+            />
           </span>
-          <span className="hidden sm:inline">{t("nav.systemStatus")}</span>
-          <span className="font-semibold text-ghost sm:hidden">{t("nav.ok")}</span>
+          <span className="hidden font-mono text-[11px] uppercase tracking-[0.24em] sm:inline">
+            IntelliSoft Agency
+          </span>
+          <span className="font-mono text-[11px] uppercase tracking-[0.12em] sm:hidden">IntelliSoft</span>
         </LocalizedLink>
 
         <nav

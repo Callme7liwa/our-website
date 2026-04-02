@@ -1,24 +1,50 @@
 {
   "eyebrow": "À propos",
-  "headline": "Une petite équipe senior. La rigueur du grand compte.",
-  "lede": "NORTHLINE est un studio de systèmes IA. Nous aidons banques, distributeurs, systèmes de santé, assureurs, usines et équipes produit à livrer copilotes et vision par ordinateur qui passent le juridique, la sécurité et l’astreinte—sans diluer le récit.",
+  "headline": "IntelliSoft Agency construit des actifs digitaux strategiques.",
+  "lede": "Bienvenue chez IntelliSoft Agency. Nous sommes une agence moderne specialisee dans la convergence entre logiciel sur mesure et intelligence artificielle. Nous agissons comme partenaire technique, pas simple executant, pour transformer des objectifs business en produits securises, evolutifs et rentables.",
   "pillars": [
     {
-      "title": "Périmètre chirurgical",
-      "body": "Nous gagnons sur des problèmes posés clairement, des surfaces serrées et des résultats mesurables—pas sur une « transformation » floue."
+      "title": "Un vrai partenariat",
+      "body": "Nous nous integrons a votre equipe avec une communication proactive, des recommandations strategiques et une transparence complete."
     },
     {
-      "title": "Discipline de production",
-      "body": "Traçabilité, masquage, validations humaines et retour arrière sont des features produit, pas des pensées après coup."
+      "title": "Resultats orientes business",
+      "body": "Chaque projet vise des objectifs metier concrets. Nous mesurons le succes par l'impact, pas par le volume de livrables."
     },
     {
-      "title": "Empathie opérationnelle",
-      "body": "Le meilleur modèle est celui que votre équipe exécute vraiment sous pression. Nous concevons pour cette réalité."
+      "title": "Qualite evolutive",
+      "body": "Nous livrons un code propre et maintenable sur des architectures modernes pour un produit stable, securise et pret a grandir."
     }
   ],
+  "servicesTitle": "Services",
+  "services": [
+    "Creation de plateformes SaaS",
+    "Creation de MVP",
+    "Creation de sites vitrines",
+    "Developpement logiciel sur mesure et web",
+    "Developpement d'applications mobiles",
+    "Solutions IA et automatisation",
+    "Extraction de donnees et ETL",
+    "Analyse de donnees et tests"
+  ],
+  "skillsTitle": "Competences",
+  "skills": [
+    "Developpement web",
+    "TypeScript",
+    "Python",
+    "React",
+    "Node.js",
+    "Angular",
+    "Java",
+    "Spring Boot",
+    "Machine Learning",
+    "Deep Learning",
+    "Data Mining",
+    "Data Extraction"
+  ],
   "stats": [
-    { "label": "Délai médian jusqu’au pilote", "value": "6 semaines" },
-    { "label": "Programmes avec évals en prod", "value": "100 %" },
-    { "label": "Playbooks sectoriels publiés", "value": "20" }
+    { "label": "Missions terminees", "value": "32" },
+    { "label": "Missions en cours", "value": "6" },
+    { "label": "Note moyenne", "value": "5.0/5" }
   ]
 }

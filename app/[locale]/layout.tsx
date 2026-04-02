@@ -20,7 +20,7 @@ export async function generateMetadata({
   return {
     title: {
       default: messages.meta.siteTitle,
-      template: "%s · NORTHLINE",
+      template: "%s · IntelliSoft Agency",
     },
     description: messages.meta.siteDescription,
     openGraph: {
@@ -29,7 +29,7 @@ export async function generateMetadata({
       type: "website",
     },
     alternates: {
-      languages: { en: "/en", fr: "/fr" },
+      canonical: "./",
     },
   };
 }

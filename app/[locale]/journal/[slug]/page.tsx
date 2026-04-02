@@ -32,6 +32,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: article.title,
       description: article.excerpt,
     },
+    alternates: {
+      canonical: `/${locale}/journal/${slug}`,
+      languages: {
+        en: `/en/journal/${slug}`,
+        fr: `/fr/journal/${slug}`,
+      },
+    },
   };
 }
 

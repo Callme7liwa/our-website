@@ -62,6 +62,12 @@ export type WorkProject = {
 export type WorkReview = {
   id: string;
   projectId: string | null;
+  isTop?: boolean;
+  rating?: number;
+  period?: string;
+  engagement?: string;
+  budget?: string;
+  highlights?: string[];
   quote: string;
   author: string;
   role: string;
@@ -73,5 +79,9 @@ export type AboutContent = {
   headline: string;
   lede: string;
   pillars: { title: string; body: string }[];
+  servicesTitle?: string;
+  services?: string[];
+  skillsTitle?: string;
+  skills?: string[];
   stats: { label: string; value: string }[];
 };

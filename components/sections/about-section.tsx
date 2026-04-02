@@ -38,6 +38,42 @@ export function AboutSection({
               </li>
             ))}
           </ul>
+
+          {content.services && content.services.length > 0 && (
+            <div className="mt-12 border-t border-ghost/[0.08] pt-10">
+              <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-ghost/45">
+                {content.servicesTitle ?? "Services"}
+              </p>
+              <div className="mt-4 flex flex-wrap gap-2.5">
+                {content.services.map((s) => (
+                  <span
+                    key={s}
+                    className="rounded-full border border-ghost/[0.14] bg-card/50 px-3 py-1.5 text-xs text-ghost/75"
+                  >
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {content.skills && content.skills.length > 0 && (
+            <div className="mt-8 border-t border-ghost/[0.08] pt-8">
+              <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-ghost/45">
+                {content.skillsTitle ?? "Skills"}
+              </p>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {content.skills.map((skill) => (
+                  <span
+                    key={skill}
+                    className="rounded-full border border-volt/25 bg-volt/10 px-2.5 py-1 font-mono text-[10px] text-volt"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
         <aside className="flex flex-col justify-between gap-10 rounded-lg border border-ghost/[0.08] bg-card/40 p-8 shadow-[inset_0_1px_0_rgba(249,249,249,0.05)] backdrop-blur-md md:p-10">
           <div>
